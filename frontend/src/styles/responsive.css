@@ -1,0 +1,34 @@
+
+@media (max-width: 1024px) {
+  :root {
+    --container-padding: 4%;
+  }
+
+  .section {
+    padding-block: var(--space-20);
+  }
+}
+
+@media (max-width: 768px) {
+  :root {
+    --container-padding: 5%;
+  }
+
+  .section {
+    padding-block: var(--space-16);
+  }
+}
+
+@media (max-width: 480px) {
+  :root {
+    --container-padding: 5%;
+  }
+
+  .section {
+    padding-block: var(--space-12);
+  }
+
+  .btn {
+    padding: 12px 20px;
+  }
+}

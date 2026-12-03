@@ -1,0 +1,993 @@
+
+/* =========================================
+   ABOUT PAGE — SHARED
+========================================= */
+
+.about-hero,
+.about-introduction,
+.company-history,
+.leadership-section,
+.manufacturing-about,
+.quality-section,
+.about-experience,
+.why-coments-section {
+  overflow: hidden;
+}
+
+.about-hero img,
+.about-intro-image img,
+.history-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.about-hero h1,
+.about-intro-content h2,
+.history-heading h2,
+.leadership-heading h2,
+.manufacturing-about-heading h2,
+.quality-content h2,
+.about-experience-heading h2,
+.why-coments-heading h2 {
+  font-family: var(--font-heading);
+  font-weight: 800;
+  letter-spacing: -2px;
+}
+
+.about-hero h1 span,
+.about-intro-content h2 span,
+.history-heading h2 span,
+.leadership-heading h2 span,
+.manufacturing-about-heading h2 span,
+.quality-content h2 span,
+.about-experience-heading h2 span,
+.why-coments-heading h2 span {
+  color: var(--color-primary);
+}
+
+/* =========================================
+   01. ABOUT HERO
+========================================= */
+
+.about-hero {
+  padding: 65px 0 0;
+  background: var(--color-background);
+}
+
+.about-hero-content {
+  max-width: 850px;
+  padding-bottom: 50px;
+}
+
+.about-hero-content h1 {
+  margin: 23px 0;
+  font-size: clamp(45px, 6vw, 75px);
+  line-height: 1.08;
+}
+
+.about-hero-content h1 span {
+  display: block;
+  color: var(--color-primary);
+}
+
+.about-hero-content > p {
+  max-width: 570px;
+  color: var(--color-muted);
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.about-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 13px;
+  margin-top: 27px;
+}
+
+.about-hero-image {
+  position: relative;
+  height: 480px;
+  overflow: hidden;
+}
+
+.about-hero-image-label {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 18px 23px;
+  background: rgba(23, 27, 32, 0.88);
+  color: var(--color-white);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+/* =========================================
+   02. COMPANY INTRODUCTION
+========================================= */
+
+.about-intro-grid {
+  display: grid;
+  grid-template-columns: 1fr 0.9fr;
+  align-items: center;
+  gap: 85px;
+}
+
+.about-intro-image {
+  position: relative;
+  height: 510px;
+}
+
+.about-intro-image > span {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  padding: 16px;
+  background: rgba(23, 27, 32, 0.85);
+  color: var(--color-white);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.about-intro-content h2 {
+  margin: 22px 0;
+  font-size: clamp(38px, 4.5vw, 57px);
+  line-height: 1.12;
+}
+
+.about-intro-content h2 span {
+  display: block;
+}
+
+.about-intro-content > p {
+  margin-bottom: 15px;
+  color: var(--color-muted);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.about-intro-year {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-top: 35px;
+  padding-top: 20px;
+  border-top: 1px solid var(--color-border);
+}
+
+.about-intro-year strong {
+  color: var(--color-primary-dark);
+  font-family: var(--font-heading);
+  font-size: 37px;
+}
+
+.about-intro-year span {
+  color: var(--color-muted);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+/* =========================================
+   03. HISTORY
+========================================= */
+
+.company-history {
+  background: var(--color-background);
+}
+
+.history-heading {
+  display: grid;
+  grid-template-columns: 1fr 0.65fr;
+  align-items: end;
+  gap: 60px;
+  margin-bottom: 50px;
+}
+
+.history-heading h2 {
+  margin-top: 20px;
+  font-size: clamp(36px, 4.5vw, 55px);
+  line-height: 1.15;
+}
+
+.history-heading h2 span {
+  display: block;
+}
+
+.history-heading > p {
+  color: var(--color-muted);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.history-layout {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: stretch;
+  gap: 70px;
+}
+
+.history-image {
+  height: 420px;
+}
+
+.history-timeline {
+  position: relative;
+  padding: 10px 0 10px 28px;
+  border-left: 1px solid var(--color-border);
+}
+
+.history-item {
+  position: relative;
+  padding-bottom: 40px;
+}
+
+.history-dot {
+  position: absolute;
+  top: 5px;
+  left: -34px;
+  width: 11px;
+  height: 11px;
+  border: 2px solid var(--color-primary);
+  border-radius: 50%;
+  background: var(--color-white);
+}
+
+.history-item > strong {
+  color: var(--color-primary-dark);
+  font-family: var(--font-heading);
+  font-size: 36px;
+}
+
+.history-item h3 {
+  margin: 10px 0;
+  font-family: var(--font-heading);
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.history-item p,
+.history-current p {
+  color: var(--color-muted);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.history-current {
+  padding: 20px;
+  background: var(--color-white);
+}
+
+.history-current span {
+  display: inline-block;
+  margin-bottom: 10px;
+  color: var(--color-primary-dark);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+/* =========================================
+   04. LEADERSHIP
+========================================= */
+
+.leadership-grid {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  align-items: center;
+  gap: 75px;
+}
+
+.leadership-heading h2 {
+  margin: 20px 0;
+  font-size: clamp(40px, 4.5vw, 58px);
+  line-height: 1.12;
+}
+
+.leadership-heading h2 span {
+  display: block;
+}
+
+.leadership-heading > p {
+  max-width: 400px;
+  color: var(--color-muted);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.leadership-profile {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  min-height: 300px;
+  background: var(--color-background);
+}
+
+.leadership-photo-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 300px;
+  padding: 20px;
+  background: #e6ebef;
+  color: var(--color-muted);
+  text-align: center;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.leadership-photo-placeholder small {
+  font-size: 9px;
+  font-weight: 500;
+}
+
+.leadership-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 32px;
+}
+
+.leadership-info > span {
+  color: var(--color-primary-dark);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.leadership-info h3 {
+  margin: 15px 0;
+  font-family: var(--font-heading);
+  font-size: 26px;
+  font-weight: 800;
+}
+
+.leadership-info p {
+  color: var(--color-muted);
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+/* =========================================
+   05. MANUFACTURING
+========================================= */
+
+.manufacturing-about {
+  background: var(--color-charcoal);
+  color: var(--color-white);
+}
+
+.manufacturing-about-heading {
+  display: grid;
+  grid-template-columns: 1fr 0.7fr;
+  align-items: end;
+  gap: 65px;
+}
+
+.manufacturing-about-heading .section-eyebrow {
+  color: var(--color-primary);
+}
+
+.manufacturing-about-heading h2 {
+  margin-top: 20px;
+  font-size: clamp(38px, 4.5vw, 58px);
+  line-height: 1.12;
+}
+
+.manufacturing-about-heading > p {
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.manufacturing-about-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-top: 55px;
+}
+
+.manufacturing-about-card {
+  position: relative;
+  min-height: 245px;
+  padding: 28px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  transition: border-color 0.25s ease, transform 0.25s ease;
+}
+
+.manufacturing-about-card:hover {
+  border-color: var(--color-primary);
+  transform: translateY(-4px);
+}
+
+.manufacturing-about-card > span {
+  position: absolute;
+  top: 22px;
+  right: 22px;
+  color: rgba(255, 255, 255, 0.4);
+  font-size: 11px;
+}
+
+.manufacturing-about-card > svg {
+  margin-bottom: 38px;
+  color: var(--color-primary);
+  font-size: 29px;
+}
+
+.manufacturing-about-card h3 {
+  margin-bottom: 12px;
+  font-family: var(--font-heading);
+  font-size: 18px;
+}
+
+.manufacturing-about-card p {
+  color: rgba(255, 255, 255, 0.62);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.factory-placeholder {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  margin-top: 55px;
+  background: #20262d;
+}
+
+.factory-placeholder-content {
+  padding: 45px;
+}
+
+.factory-placeholder-content > span {
+  color: var(--color-primary);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.factory-placeholder-content h3 {
+  margin: 20px 0;
+  font-family: var(--font-heading);
+  font-size: 34px;
+  line-height: 1.2;
+}
+
+.factory-placeholder-content h3 span {
+  display: block;
+  color: var(--color-primary);
+}
+
+.factory-placeholder-content p {
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.factory-placeholder-content .text-link {
+  color: var(--color-primary);
+}
+
+.factory-placeholder-visual {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  min-height: 300px;
+  padding: 30px;
+  background: #2b333c;
+  color: rgba(255, 255, 255, 0.5);
+  text-align: center;
+}
+
+.factory-placeholder-visual svg {
+  color: var(--color-primary);
+  font-size: 60px;
+}
+
+.factory-placeholder-visual span {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+/* =========================================
+   06. QUALITY & CERTIFICATION
+========================================= */
+
+.quality-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: 80px;
+}
+
+.quality-content h2 {
+  margin: 20px 0;
+  font-size: clamp(38px, 4.5vw, 56px);
+  line-height: 1.12;
+}
+
+.quality-content h2 span {
+  display: block;
+}
+
+.quality-content > p {
+  max-width: 530px;
+  color: var(--color-muted);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.quality-points {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-top: 30px;
+}
+
+.quality-points > div {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  color: var(--color-text);
+  font-size: 13px;
+}
+
+.quality-points svg {
+  flex-shrink: 0;
+  color: var(--color-primary-dark);
+  font-size: 18px;
+}
+
+.certification-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 330px;
+  padding: 35px;
+  border: 1px solid var(--color-border);
+  background: var(--color-background);
+  text-align: center;
+}
+
+.certification-icon {
+  display: grid;
+  width: 65px;
+  height: 65px;
+  place-items: center;
+  margin-bottom: 20px;
+  border-radius: 50%;
+  background: var(--color-white);
+  color: var(--color-primary-dark);
+  font-size: 29px;
+}
+
+.certification-placeholder > span {
+  color: var(--color-muted);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.certification-placeholder h3 {
+  margin: 14px 0;
+  font-family: var(--font-heading);
+  font-size: 26px;
+}
+
+.certification-placeholder p {
+  max-width: 330px;
+  color: var(--color-muted);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.certification-status {
+  margin-top: 22px;
+  padding: 9px 13px;
+  border: 1px solid var(--color-border);
+  color: var(--color-muted);
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+/* =========================================
+   07. EXPERIENCE
+========================================= */
+
+.about-experience {
+  background: var(--color-primary);
+  color: var(--color-white);
+}
+
+.about-experience-heading {
+  max-width: 750px;
+}
+
+.about-experience-heading .section-eyebrow {
+  color: var(--color-white);
+}
+
+.about-experience-heading h2 {
+  margin: 20px 0;
+  font-size: clamp(40px, 5vw, 62px);
+  line-height: 1.12;
+}
+
+.about-experience-heading h2 span {
+  display: block;
+  color: var(--color-charcoal);
+}
+
+.about-experience-heading > p {
+  max-width: 570px;
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.about-experience-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin-top: 55px;
+  border-top: 1px solid rgba(255, 255, 255, 0.4);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.about-experience-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 30px;
+  border-right: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.about-experience-stat:first-child {
+  padding-left: 0;
+}
+
+.about-experience-stat:last-child {
+  border-right: 0;
+}
+
+.about-experience-stat strong {
+  font-family: var(--font-heading);
+  font-size: clamp(30px, 4vw, 48px);
+  font-weight: 800;
+}
+
+.about-experience-stat span {
+  font-size: 12px;
+}
+
+.experience-explore-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 30px;
+  color: var(--color-white);
+  font-size: 13px;
+  font-weight: 800;
+}
+
+/* =========================================
+   08. WHY COMENTS
+========================================= */
+
+.why-coments-heading {
+  max-width: 760px;
+  margin-bottom: 45px;
+}
+
+.why-coments-heading h2 {
+  margin: 20px 0;
+  font-size: clamp(38px, 4.5vw, 56px);
+  line-height: 1.12;
+}
+
+.why-coments-heading h2 span {
+  display: block;
+}
+
+.why-coments-heading > p {
+  max-width: 560px;
+  color: var(--color-muted);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.why-coments-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 17px;
+}
+
+.why-coments-card {
+  min-height: 220px;
+  padding: 25px;
+  border: 1px solid var(--color-border);
+  transition: border-color 0.25s ease, transform 0.25s ease;
+}
+
+.why-coments-card:hover {
+  border-color: var(--color-primary);
+  transform: translateY(-4px);
+}
+
+.why-coments-card > span {
+  color: var(--color-primary-dark);
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.why-coments-card h3 {
+  margin: 28px 0 12px;
+  font-family: var(--font-heading);
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.why-coments-card p {
+  color: var(--color-muted);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.why-coments-cta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  margin-top: 45px;
+  padding: 35px;
+  background: var(--color-background);
+}
+
+.why-coments-cta h3 {
+  margin-bottom: 8px;
+  font-family: var(--font-heading);
+  font-size: 21px;
+}
+
+.why-coments-cta p {
+  color: var(--color-muted);
+  font-size: 13px;
+}
+
+/* =========================================
+   RESPONSIVE — TABLET
+========================================= */
+
+@media (max-width: 1024px) {
+  .about-intro-grid {
+    gap: 45px;
+  }
+
+  .history-layout {
+    gap: 40px;
+  }
+
+  .leadership-grid {
+    gap: 35px;
+  }
+
+  .quality-grid {
+    gap: 40px;
+  }
+
+  .why-coments-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* =========================================
+   RESPONSIVE — MOBILE
+========================================= */
+
+@media (max-width: 768px) {
+  .about-hero {
+    padding-top: 50px;
+  }
+
+  .about-hero-content {
+    padding-bottom: 35px;
+  }
+
+  .about-hero-content h1 {
+    font-size: clamp(42px, 9vw, 60px);
+    letter-spacing: -2px;
+  }
+
+  .about-hero-image {
+    height: 340px;
+  }
+
+  .about-intro-grid,
+  .history-heading,
+  .history-layout,
+  .leadership-grid,
+  .manufacturing-about-heading,
+  .quality-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-intro-grid {
+    gap: 35px;
+  }
+
+  .about-intro-image {
+    height: 350px;
+  }
+
+  .about-intro-content h2 {
+    font-size: 43px;
+  }
+
+  .history-heading,
+  .manufacturing-about-heading {
+    gap: 22px;
+  }
+
+  .history-layout {
+    gap: 35px;
+  }
+
+  .history-image {
+    height: 330px;
+  }
+
+  .leadership-grid {
+    gap: 35px;
+  }
+
+  .leadership-profile {
+    grid-template-columns: 1fr;
+  }
+
+  .leadership-photo-placeholder {
+    min-height: 260px;
+  }
+
+  .manufacturing-about-heading h2 {
+    font-size: 43px;
+  }
+
+  .manufacturing-about-grid {
+    grid-template-columns: 1fr;
+    margin-top: 35px;
+  }
+
+  .manufacturing-about-card {
+    min-height: 200px;
+  }
+
+  .manufacturing-about-card > svg {
+    margin-bottom: 25px;
+  }
+
+  .factory-placeholder {
+    grid-template-columns: 1fr;
+  }
+
+  .factory-placeholder-content {
+    padding: 30px;
+  }
+
+  .factory-placeholder-visual {
+    min-height: 230px;
+  }
+
+  .quality-grid {
+    gap: 35px;
+  }
+
+  .about-experience-heading h2 {
+    font-size: 44px;
+  }
+
+  .about-experience-stats {
+    grid-template-columns: 1fr;
+    margin-top: 35px;
+  }
+
+  .about-experience-stat,
+  .about-experience-stat:first-child {
+    padding: 23px 0;
+    border-right: 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.4);
+  }
+
+  .about-experience-stat:last-child {
+    border-bottom: 0;
+  }
+
+  .why-coments-heading h2 {
+    font-size: 43px;
+  }
+
+  .why-coments-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .why-coments-card {
+    min-height: 180px;
+  }
+
+  .why-coments-cta {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 28px;
+  }
+}
+
+/* =========================================
+   RESPONSIVE — SMALL MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+  .about-hero-content h1 {
+    font-size: 40px;
+  }
+
+  .about-hero-actions {
+    flex-direction: column;
+  }
+
+  .about-hero-actions .btn {
+    width: 100%;
+  }
+
+  .about-hero-image {
+    height: 270px;
+  }
+
+  .about-hero-image-label {
+    padding: 13px;
+    font-size: 8px;
+  }
+
+  .about-intro-image {
+    height: 280px;
+  }
+
+  .about-intro-content h2,
+  .history-heading h2,
+  .leadership-heading h2,
+  .manufacturing-about-heading h2,
+  .quality-content h2,
+  .why-coments-heading h2 {
+    font-size: 36px;
+  }
+
+  .history-image {
+    height: 260px;
+  }
+
+  .leadership-info {
+    padding: 25px;
+  }
+
+  .factory-placeholder-content h3 {
+    font-size: 29px;
+  }
+
+  .about-experience-heading h2 {
+    font-size: 37px;
+  }
+
+  .why-coments-cta h3 {
+    font-size: 18px;
+  }
+}
